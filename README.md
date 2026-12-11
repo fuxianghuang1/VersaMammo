@@ -300,19 +300,24 @@ Please follow the steps:
    ```
 
 # 📜 Cite
-If you find VersaMammo helpful for your work, please kindly cite our [paper](https://arxiv.org/abs/2509.20271) :
+If you find VersaMammo useful for your research, please cite our paper in [*Nature Biomedical Engineering*](https://www.nature.com/articles/s41551-026-01799-0).
 
 ```bibtex
-@misc{huang2026versamammo,
-      title={A Versatile Foundation Model for AI-enabled Mammogram Interpretation}, 
-      author={Fuxiang Huang and Jiayi Zhu and Yunfang Yu and Yu Xie and Yuan Guo and Qingcong Kong and Mingxiang Wu and Xinrui Jiang and Shu Yang and Jiabo Ma and Ziyi Liu and Zhe Xu and Zhixuan Chen and Yujie Tan and Zifan He and Luhui Mao and Xi Wang and Junlin Hou and Lei Zhang and Qiong Luo and Zhenhui Li and Herui Yao and Hao Chen},
-      year={2026},
-      eprint={2509.20271},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2509.20271}, 
+@article{huang2026versamammo,
+  title   = {A versatile foundation model for {AI}-enabled mammogram interpretation},
+  author  = {Huang, Fuxiang and Zhu, Jiayi and Yu, Yunfang and Xie, Yu and
+             Guo, Yuan and Kong, Qingcong and Wu, Mingxiang and Jiang, Xinrui and
+             Yang, Shu and Ma, Jiabo and Liu, Ziyi and Xu, Zhe and Chen, Zhixuan and
+             Tan, Yujie and He, Zifan and Mao, Luhui and Bie, Yequan and Hou, Junlin and
+             Zhang, Lei and Wang, Xi and Luo, Qiong and Li, Zhenhui and Yao, Herui and
+             Chen, Hao},
+  journal = {Nature Biomedical Engineering},
+  year    = {2026},
+  doi     = {10.1038/s41551-026-01799-0},
+  url     = {https://doi.org/10.1038/s41551-026-01799-0}
 }
 ```
+
 # 🙏 Acknowledgements
 
 We thank the authors of the following open-source projects for their valuable contributions:
